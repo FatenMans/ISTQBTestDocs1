@@ -1,0 +1,22 @@
+{
+  "newCustomer": {
+    "userId": "user_#RANDOMSTRING#",
+    "password": "Password123",
+    "confirmPassword": "Password123",
+    "firstName": "Auto",
+    "lastName": "Test",
+    "email": "GENERATE",
+    "phone": "123456789",
+    "address1": "123 Main Street",
+    "city": "Tunis",
+    "state": "TN",
+    "zip": "1000",
+    "country": "Tunisia"
+  },
+
+  "existingCustomer": {
+    "username": "j2ee",
+    "password": "j2ee",
+    "confirmPassword": "j2ee"
+  }
+}
